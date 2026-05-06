@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CashSnap — Finanzas personales sencillas</title>
+<meta name="description" content="CashSnap: app de finanzas personales para Android. Todo en local, sin cuentas ni nubes. Pago único de 4,99 €.">
+<style>
+  :root {
+    --primary: #6C63FF;
+    --ingreso: #3DB88A;
+    --txt-dark: #1a1a2e;
+    --txt-soft: #6b6b80;
+    --bg: #ffffff;
+    --card: #f7f7fb;
+    --border: #e5e5ee;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    color: var(--txt-dark);
+    background: var(--bg);
+    line-height: 1.55;
+    font-size: 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 22px 48px; }
+  header { text-align: center; padding: 32px 0 24px; }
+  header .logo {
+    display: inline-block;
+    width: 72px; height: 72px;
+    background: var(--primary);
+    border-radius: 18px;
+    color: white;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 72px;
+    margin-bottom: 14px;
+  }
+  header h1 {
+    font-size: 32px;
+    margin: 6px 0 8px;
+    color: var(--txt-dark);
+  }
+  header p.tagline {
+    color: var(--txt-soft);
+    font-size: 16px;
+    margin: 0;
+  }
+  .price {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 6px 14px;
+    background: var(--primary);
+    color: white;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin: 36px 0 12px;
+  }
+  ul.features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ul.features li {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  ul.features li .emoji { font-size: 22px; line-height: 1; }
+  ul.features li strong { display: block; margin-bottom: 2px; }
+  ul.features li span { color: var(--txt-soft); font-size: 14px; }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .links a {
+    flex: 1 1 200px;
+    text-align: center;
+    padding: 14px 18px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.15s;
+  }
+  .links a:hover { background: #ecebf6; }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--txt-soft);
+    font-size: 13px;
+    text-align: center;
+  }
+  footer a { color: var(--primary); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">C</div>
+    <h1>CashSnap</h1>
+    <p class="tagline">Finanzas personales sencillas, 100% en tu dispositivo.</p>
+    <span class="price">Pago único · 4,99 € · sin suscripciones</span>
+  </header>
+
+  <h2>¿Qué es CashSnap?</h2>
+  <p>
+    Una app de Android para apuntar tus gastos e ingresos, marcar metas de
+    ahorro y controlar tus presupuestos. Todo se guarda en tu teléfono — sin
+    cuentas, sin servidores, sin subir nada a la nube.
+  </p>
+
+  <h2>Lo que incluye Premium</h2>
+  <ul class="features">
+    <li><span class="emoji">📄</span><div><strong>Exportar a CSV y PDF</strong><span>Comparte tus informes con quien quieras, sin límites.</span></div></li>
+    <li><span class="emoji">🎯</span><div><strong>Metas y presupuestos ilimitados</strong><span>Sin tope: tantas metas y categorías como necesites.</span></div></li>
+    <li><span class="emoji">♾️</span><div><strong>Transacciones sin límite diario</strong><span>Registra todo lo que quieras cada día sin tope.</span></div></li>
+  </ul>
+
+  <h2>Documentos legales</h2>
+  <div class="links">
+    <a href="privacy.html">Política de Privacidad</a>
+    <a href="terms.html">Términos y Condiciones</a>
+  </div>
+
+  <footer>
+    <p>
+      Contacto: <a href="mailto:crmclyo@gmail.com">crmclyo@gmail.com</a><br>
+      © 2026 CashSnap
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
